@@ -66,6 +66,10 @@ path = "src/bin/cli.rs"
 name = "mujina-tui"
 path = "src/bin/tui.rs"
 
+[[bin]]
+name = "mujina-m64-probe"
+path = "src/bin/m64_probe.rs"
+
 [features]
 default = []
 skip-pty-tests = []  # Skip PTY-based serial tests that may hang in some environments
